@@ -1,0 +1,10 @@
+[package]
+name = "shipment-webhook-retry"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "shipment-webhook-retry"
+path = "src/main.rs"
+
+[dependencies]
